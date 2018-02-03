@@ -43,21 +43,26 @@ For executing the tasks given in the lab assignment, advanced version of Python 
 **Task 1:**   
 For UMKC web application, the password should meet some requirements to be accepted. A desired password is entered by the user and code iterates itself until the desired password meets the requirements of the valid password and prints it if it is a success.   
 The screenshot shows the input being entered by the user in green and the modifications are given. The output is shown with a Success message and printing the valid password which meets the given details.   
-![](https://github.com/SSDeepthiKatta/Python/blob/master/LAB1/Screenshots/input_output/q1_output.PNG)   
+  
+![](https://github.com/SSDeepthiKatta/Python/blob/master/LAB1/Screenshots/input_output/q1_output.PNG)     
 **Task 2:**  
 Here, a sentence is taken from the user as input. Three different outputs are printed by running a single function.   
 	Firstly, to print the middle word of the sentence if it has odd number of words and to print to middle words if it has even number of words in a sentence.   
 	The second output is to print the longest word among all the words in the given sentence.   
-	Finally, to print a reversed sentence is printed reversing all the words of the given sentence while keeping the sentence structure as given.  
-![](https://github.com/SSDeepthiKatta/Python/blob/master/LAB1/Screenshots/input_output/q2_output_a.PNG)   
-![](https://github.com/SSDeepthiKatta/Python/blob/master/LAB1/Screenshots/input_output/q2_output_b.PNG)   
+	Finally, to print a reversed sentence is printed reversing all the words of the given sentence while keeping the sentence structure as given.   
+  
+![](https://github.com/SSDeepthiKatta/Python/blob/master/LAB1/Screenshots/input_output/q2_output_a.PNG)     
+  
+![](https://github.com/SSDeepthiKatta/Python/blob/master/LAB1/Screenshots/input_output/q2_output_b.PNG)     
 **Task 3:**  
 This task takes input a list of numbers separated by “,”. List of numbers who sum gives a zero are printed as output.   
+  
 ![](https://github.com/SSDeepthiKatta/Python/blob/master/LAB1/Screenshots/input_output/q3_output.PNG)   
 **Task 4:**   
 Python and Web classes student list are given as an input for this task. The output comprises of two lists.   
 	One of them printing the list of students who have common classes in both the courses mentioned.   
 	While the other list is to print remaining students who does not have any common between the courses.  
+  
 ![](https://github.com/SSDeepthiKatta/Python/blob/master/LAB1/Screenshots/input_output/q4_output.PNG)   
  
 # IMPLEMENTATION & CODE SNIPPET   
