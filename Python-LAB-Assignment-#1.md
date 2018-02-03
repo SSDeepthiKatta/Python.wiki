@@ -1,7 +1,7 @@
 Welcome to Python Lab Assignment #1 Wiki Page!  
   
 # AUTHOR   
-The wiki page gives the documented picture of Lab Assignment #1 submitted by SATYA SAI DEEPTHI KATTA (ID: 21), a graduate student majoring in Computer Science at University of Missouri Kansas City. The lab assignment carried out under Python and Deep Learning course(CS5590) taught by Dr. Yungyug Lee along with Rashmi, Saira and Vijaya Yeruva.   
+The wiki page gives the documented picture of Lab Assignment #1 submitted by **SATYA SAI DEEPTHI KATTA (ID: 21)**, a graduate student majoring in Computer Science at University of Missouri Kansas City. The lab assignment carried out under Python and Deep Learning course(CS5590) taught by Dr. Yungyug Lee along with Rashmi, Saira and Vijaya Yeruva.   
 
 # OBJECTIVE   
 The main aim of the lab work is to create an exposure to some basic concepts in Python language like:   
@@ -60,26 +60,41 @@ Python and Web classes student list are given as an input for this task. The out
 ![](https://github.com/SSDeepthiKatta/Python/blob/master/LAB1/Screenshots/input_output/q4_output.PNG)   
  
 # IMPLEMENTATION & CODE SNIPPET   
-_**Task 1:**_   
+# Task 1:  
 Python code to validate a password starts with initializing special characters given in the requirements i.e., [$, @, !, *] . Then a Boolean return value is given value True. Now a function is written to set a valid password for UMKC Web application.   
-![](https://github.com/SSDeepthiKatta/Python/blob/master/LAB1/Screenshots/code%20snippets/pswd1.PNG)   
+   
+![](https://github.com/SSDeepthiKatta/Python/blob/master/LAB1/Screenshots/code%20snippets/pswd1.PNG)     
+  
 The python function pswd_chk() validates the user desired input password by iterating a while loop which checks for return value. If return value is true, then the loop is executed asking the user for a desired input.    
 Now, if else statements are used to check for the requirements namely, at least one uppercase, numeric value, and length of password should be in range of 6-16, mostly importantly containing one of the special characters stated.  
-If all the conditions are satisfied, a success message is printed by breaking the while loop. The function returns a print statement with the valid password best suited for the application.  
-![](https://github.com/SSDeepthiKatta/Python/blob/master/LAB1/Screenshots/code%20snippets/pswd2.PNG)   
-_**Task 2:**_   
+If all the conditions are satisfied, a success message is printed by breaking the while loop. The function returns a print statement with the valid password best suited for the application.    
+   
+![](https://github.com/SSDeepthiKatta/Python/blob/master/LAB1/Screenshots/code%20snippets/pswd2.PNG)     
+  
+# Task 2:
 This task import system specification library as the input is taken from the user using built-in function input(). The python function to print the listed output of the task are written in the function defining revlongmiddleSen() with a input parameter of sentence given by the user.   
+  
+
 ![](https://github.com/SSDeepthiKatta/Python/blob/master/LAB1/Screenshots/code%20snippets/sent1.PNG)   
+  
 In revlongmiddleSen(), firstly words in a sentence are separated into list form by splitting them using space between them. Total word count of the sentence is stored in str_len.   
 To find middle words, a middle parameter is considered which calculates float value by diving number of words by 2. If condition statements is used to print the middle words of the sentence if the words are odd, while else condition is executed if the words are even.   
+  
 ![](https://github.com/SSDeepthiKatta/Python/blob/master/LAB1/Screenshots/code%20snippets/sent2.PNG)   
+  
 For printing the longest word of the sentence, a for is iterated taking the length of each word and storing them in two different parameters. Here, pivot is used to store the length of the word being iterated. While long_str stores the value of the longest word value and keep changing it if it encounters longer word length than one being stored.    
+  
 ![](https://github.com/SSDeepthiKatta/Python/blob/master/LAB1/Screenshots/code%20snippets/sent3.PNG)   
+  
 To reverse a word is done by using word[::-1], prints the words right to left. In the code .join() is used for combing all the words and making them into a sentence leaving space between the reversed words.   
+  
 ![](https://github.com/SSDeepthiKatta/Python/blob/master/LAB1/Screenshots/code%20snippets/sent4.PNG)    
+  
 # Task 3:   
 The user defined list of numbers is given using a separator (,) as input for the task. A parameter ‘n’ stores the value of total number of words given. A python function tripletsumzero() inputting parameters of the user defined list along with number count.   
+  
 ![](https://github.com/SSDeepthiKatta/Python/blob/master/LAB1/Screenshots/code%20snippets/triplet1.PNG)    
+  
 In tripletsumzero() function, firstly found variable is initialized to False Boolean value.  
 Then the list given by user is sorted into an array.  
 Now a loop is run from 0 to n-2 elements, initializing the index variables representing left and right.  
@@ -89,15 +104,23 @@ Inside a loop, sum of the elements is calculated which are present in left, righ
 	If the sum is less than zero then left value counter is incremented and the right value remains the same.  
 	If the sum is greater than zero then the right counter is decremented while the left value remains unchanged.   
 If there is no triplet found in the list given, then the ‘found’ value remains constant throughout the loop i.e. False, so if loop at the end of function is iterated printing ‘No Triplet Found whose Sum is Zero’.  
+  
 ![](https://github.com/SSDeepthiKatta/Python/blob/master/LAB1/Screenshots/code%20snippets/triplet%202.PNG)   
+  
 # Task 4:   
 List of students enrolled in the courses Python and Wed Application are given as input to the task. A function common() with input parameters of Python and Web students list is developed to find out the common students enrolled in both the classes. Whereas not_common() function is defined with same input parameters to find and print the list of students who don’t have classes in common.   
+  
 ![](https://github.com/SSDeepthiKatta/Python/blob/master/LAB1/Screenshots/code%20snippets/com_list.PNG)   
+   
 Two loops are used to build common() function and the names of all common students is stored in a list name ‘result’. Every element in Python list is compared with every element of Web list, if a match is found then the name is appended to result list and printed at the end.   
+   
 ![](https://github.com/SSDeepthiKatta/Python/blob/master/LAB1/Screenshots/code%20snippets/com_list2.PNG)   
+  
 Not_common() is designed using the same concept of using two loops and storing the result as a list. But instead of comparing and finding same elements of list, non-common elements are appended into the result1 list. 
 In the first loop, Python list is iterated against Web then the non-common student’s names from python are stored in result1. In the second loop, Web list is iterated against  Python and the students names from Web list are appended to the list of students already containing in result1.   
+  
 ![](https://github.com/SSDeepthiKatta/Python/blob/master/LAB1/Screenshots/code%20snippets/com_list3.PNG)    
+  
 # DEPLOYMENT  
 For this assignment, all the code is deployed on PYCHARM software saving all the program files in .py format. The console window is used for giving the inputs and for getting the outputs from the code.  
 **Task 1 Deployment:**  
