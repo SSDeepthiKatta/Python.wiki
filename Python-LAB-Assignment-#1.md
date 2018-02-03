@@ -1,7 +1,7 @@
 Welcome to Python Lab Assignment #1 Wiki Page!  
   
 # AUTHOR   
-The wiki page gives the documented picture of Lab Assignment #1 submitted by **SATYA SAI DEEPTHI KATTA (ID: 21)**, a graduate student majoring in Computer Science at University of Missouri Kansas City. The lab assignment carried out under Python and Deep Learning course(CS5590) taught by Dr. Yungyug Lee along with Rashmi, Saira and Vijaya Yeruva.   
+The wiki page gives the documented picture of Lab Assignment #1 submitted by **SATYA SAI DEEPTHI KATTA (ID: 21)**, a graduate student majoring in Computer Science at University of Missouri Kansas City. The lab assignment carried out under Python and Deep Learning course(CS5590) taught by Dr. Yungyug Lee along with Rashmi, Saria and Vijaya Yeruva.   
 
 # OBJECTIVE   
 The main aim of the lab work is to create an exposure to some basic concepts in Python language like:   
