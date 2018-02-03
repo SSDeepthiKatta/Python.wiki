@@ -16,7 +16,7 @@ The assignment is divided into four tasks which focuses to make one familiar wit
 # FEATURES   
 The features involved in each task are documented below.   
 **Task 1:**  
-_Validate Password_   
+**_Validate Password_**   
 In any web application the user needs to login using a valid password. For the UMKC Web application, the following are requirements for valid password.  
 a) password length must be between 6 and 16 characters long.  
 b) it should have at least one numeric value.   
@@ -24,17 +24,17 @@ c) password should contain a special character in the list of $, @, !, *
 d) password should contain at least one upper and lower case letter.   
 The task to python function using loops to set a valid password for user login.   
 **Task 2:**   
-_Printing form Sentence_    
+**_Printing form Sentence_**     
 The task to write a python function which gives takes input sentence from user and prints  
 -	middle words of given sentence  
 -	longest word among all the listed words in sentence  
 -	reversed sentence with all characters from left to right.     
   
 **Task 3:**  
-_Triplet sum to zero_   
+**_Triplet sum to zero_**  
 This task finds triplets whose sum will be zero from the list of numbers given by the user.    
-**Task 4:**  
-_Printing common and uncommon lists_    
+**Task 4:**    
+**_Printing common and uncommon lists_**     
 The scenario comprises of two lists of students attending two classes namely Python and Web. The task to find the common students attending both the classes and print them in a list. Along with this, a separate list needs to printed displaying the students who don’t attend both the classes.   
 # CONFIGURATION   
 For executing the tasks given in the lab assignment, advanced version of Python 3.6.4 is used and the code is built in PYCHARM Software.   
