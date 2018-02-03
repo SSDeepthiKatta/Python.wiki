@@ -28,7 +28,8 @@ _Printing form Sentence_
 The task to write a python function which gives takes input sentence from user and prints  
 -	middle words of given sentence  
 -	longest word among all the listed words in sentence  
--	reversed sentence with all characters from left to right.   
+-	reversed sentence with all characters from left to right.     
+  
 **Task 3:**  
 _Triplet sum to zero_   
 This task finds triplets whose sum will be zero from the list of numbers given by the user.    
