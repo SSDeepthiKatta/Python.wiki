@@ -13,18 +13,18 @@ The assignment is divided into four tasks which focuses to make one familiar wit
 •	To display the most frequent value in the vector list.   
 # FEATURES   
 The features involved in each task are documented below.   
-# Task 1:   
+### Task 1:   
 **__Price Range Books List__**   
 In UMKC book store, a dictionary is available with all the books and their prices. The main feature of the task is to write a program to find the books in the range given by the user.   
 
-# Task 2:   
+### Task 2:   
 **_Performing Operations on Contact List_**   
 The task is to perform operations on the contact list of the mobile. The operations include   
 -	Displaying contact details by searching with name.   
 -	Displaying contact details by searching with number.   
 -	To edit a contact by name.   
 -	Exit the program   
-# Task 3:    
+### Task 3:    
 **_Create Management System_**     
 This task involves building a management system among the list given with all the classes. The management system must have 
 -	atleast five classes,   
@@ -34,7 +34,7 @@ This task involves building a management system among the list given with all th
 -	 usage of atleast one private data member in the code.    
 -	instances need to be created for all the classes.   
 -	code must point out all the features listed above with comments.   
-# Task 4:   
+### Task 4:   
 **_Printing Frequent Value of List_**   
 The simple task to display the most frequently occurring number in the random vector list of 15 numbers ranging from 0 to 20.   
 
@@ -51,10 +51,11 @@ This task involves performing operations on the contact list.
 ![](https://github.com/SSDeepthiKatta/Python/blob/master/LAB2/Documentation/Screenshots/Input_output/t2_output1.PNG)    
 To edit the contact by name, the input needs to be given is a name for which number needs to be changed. After inserting the name, new number needs to be given by the user. After successful modification of the number, output displaying the modified number along with all contacts is given on console window.     
 The option quits the program by displaying a message.     
-![](https://github.com/SSDeepthiKatta/Python/blob/master/LAB2/Documentation/Screenshots/Input_output/t2_output2.PNG)   Task 3:   
+![](https://github.com/SSDeepthiKatta/Python/blob/master/LAB2/Documentation/Screenshots/Input_output/t2_output2.PNG)   
+## Task 3:   
 Traveler’s details are given as the input for the classes, the confirmation printing all the details is given as output for the task using multiple inheritance.    
 ![](https://github.com/SSDeepthiKatta/Python/blob/master/LAB2/Documentation/Screenshots/Input_output/t3_output.PNG)    
-Task 4:    
+## Task 4:    
 Random vector list is given as the input and the most frequently occurring number in the random list is given as output for this task.    
 ![](https://github.com/SSDeepthiKatta/Python/blob/master/LAB2/Documentation/Screenshots/Input_output/t4_output.PNG)    
 # IMPLEMENTATION & CODE SNIPPET    
@@ -113,3 +114,6 @@ As the input is generating the random list, the output is directly displayed in 
 The provided code meets all the requirements of the tasks given. But few limitations of the code are listed below:   
 	In Task 2, names given as input needs to be case sensitive and the contact number accepting doesn’t limit to 10 digits.
 # REFERENCES   
+[codereview](https://codereview.stackexchange.com/questions/127229/program-to-edit-an-address-book-stored-as-a-json-file)
+[stackexchange](https://codereview.stackexchange.com/questions/49124/airline-hotel-reservation-system-in-python-follow-up)   
+[stackoverflow](https://stackoverflow.com/questions/1518522/python-most-common-element-in-a-list)
