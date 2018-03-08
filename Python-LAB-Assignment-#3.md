@@ -138,3 +138,6 @@ The provided code meets all the requirements of the tasks given. But few limitat
 
 
 # REFERENCES   
+[1] ![](http://www.apnorton.com/blog/2016/12/19/Visualizing-Multidimensional-Data-in-Python/)    
+[2] ![](https://www.kdnuggets.com/2016/06/select-support-vector-machine-kernels.html)   
+[3] ![](http://stackabuse.com/k-nearest-neighbors-algorithm-in-python-and-scikit-learn/)
