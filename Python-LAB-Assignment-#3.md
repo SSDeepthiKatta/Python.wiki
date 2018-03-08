@@ -130,8 +130,11 @@ Considered input data is loaded form iris dataset and the figure depicting the a
 ![](https://github.com/SSDeepthiKatta/Python/blob/master/LAB3/Documentation/Screenshots/Deployment/t4-d.png)    
   
 # LIMITATIONS   
-The provided code meets all the requirements of the tasks given. But few limitations of the code are listed below:   
-	In Task 1,    
-	
+The provided code meets all the requirements of the tasks given. But few limitations of the code are listed below:     
+* The limitation commonly observed in all the tasks is the data being loaded from the datasets randomly takes input every time when the task is executed which gives the varied results and accuracy values. But to note that each time the values depicts the same exact conclusion from each execution.    
+* In Task 2, limitation is considering the dataset of linear data and performing linear kernel which shows higher accuracy. Instead RBF kernel gives the accurate results for the real time non-linear problems.    
+* In Task 3, the input text can be limitation. Here 120KB text file is taken as input which takes execution time of about 5 secs to give the output. In the real-time applications, if the document content is in GB then the computational time would be a challenging task.    
+* In Task 4, using higher K value leads to less accuracy but can be used for larger datasets which is different in here where the considered dataset is very less comparably.
+
 
 # REFERENCES   
