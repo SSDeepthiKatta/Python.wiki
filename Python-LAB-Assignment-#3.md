@@ -1,1 +1,133 @@
 Welcome to Wiki page!
+# AUTHOR
+This document is a part of Lab Assignment #2 submitted by SATYA SAI DEEPTHI KATTA (ID: 21), a graduate student majoring in computer science at University of Missouri Kansas City. The lab assignment carried out under Python and Deep Learning course(CS5590) taught by Dr. Yungyug Lee along with Rashmi, Saira and Vijaya Yeruva.    
+
+# OBJECTIVE   
+The main aim of the lab work is to create an exposure to some concepts in Python language like:   
+	Linear Discriminant Analysis   
+	Support Vector Machine: linear and rbf kernel   
+	K – nearest neighbor’s algorithm   
+	Concepts of Lemmatization, Bi grams etc   
+The assignment is divided into four tasks which focuses to make one familiar with the python concepts listed above.   
+•	To plot Linear Discriminant Analysis on any loaded dataset.   
+•	To implement SVM classification using Linear and RBF Kernel.   
+•	To read a file and perform operations listed like Lemmatization, Bi-grams etc.   
+•	To report the views by varying the K value from 1 to 50.   
+# FEATURES   
+The features involved in each task are documented below.  
+**Task 1:**  
+**_LDA on Wine Dataset_**   
+The task is to perform the Linear Discriminant analysis on wine dataset by loading the values and give the classification of 3 classes in the dataset. Also to state the convincible differences between logistic regression and linear discrimination analysis.    
+**Task 2:**  
+**_SVM classification on Linear and RBF_**    
+The task mainly features the differences between the SVM classifications on any dataset which is split into 20% testing data and 80% training data.     
+To apply SVC with Linear Kernel and RBF kernel and report which is better for the dataset taken in the program.   
+**Task 3:**  
+**_NPL Features_**   
+This task involves applying NLP features on a input text   
+-	to use lemmatization on the words   
+-	to apply bi-grams on the text   
+-	to print the top five bi-grams mostly repeated in the text  
+-	to print the sentences which has top five bi-grams   
+**Task 4:**  
+**_Variation in K Value_**     
+This task mainly reports the views on the accuracy of  KNN algorithm by changing the value of K from 1 to 50.  
+
+# CONFIGURATION   
+For executing the tasks given in the lab assignment, advanced version of Python 3.6.4 is used and the code is built in PYCHARM Software.   
+# INPUT/OUTPUT SCREENSHOTS   
+## Task 1:   
+The Digits Dataset is taken as input and a prediction model is built with 30%testing data and 70% training data. The output is given as the figure plotting the linear discriminant analysis on the digits dataset.   
+ ![](https://github.com/SSDeepthiKatta/Python/blob/master/LAB3/Documentation/Screenshots/in-out/output1.PNG)      
+**Explanation:**  
+LR(Logistic Regression) makes no assumptions on the distribution of the explanatory data, LDA has been developed for normally distributed explanatory variables. It is therefore reasonable to expect LDA to give better results in the case when the normality assumptions are fulfilled, but in all other situations LR should be more appropriate.    
+## Task 2:   
+The digits dataset is given as the input for the task. The data and target are loaded form the digits dataset into the variables and the SVC is applied on Linear and RBF Kernel.     
+The accuracy values from the support vector classifications are given as the output.  
+![](https://github.com/SSDeepthiKatta/Python/blob/master/LAB3/Documentation/Screenshots/in-out/t2_output.PNG)    
+**Explanation:**  
+Here in this task, we have considered the randomized linear data with less dataset. Linear kernel is a parametric model whose complexity increases with the increasing of the dataset. Here only 3-dimensional data [0,1,2] is considered. So linear kernel gives more accuracy than RBF(Radial Basis Function) which is basically for non linear problems with larger dimensional datasets.    
+## Task 3:   
+A text file is given as the input. Different NLP operations are taken as output like lemmatization of the words, getting the bi-grams for the text file, printing  most commonly repeated five bi-grams and finally printing the sentences with commonly repeated top five bi-grams.   
+![](https://github.com/SSDeepthiKatta/Python/blob/master/LAB3/Documentation/Screenshots/in-out/t3_output.PNG)    
+## Task 4:   
+The iris dataset is loaded taking its data and responses as input in this task. The output is a figure plotting the accuracy obtained from KNN algorithm for the K value ranging from 1 to 50.   
+![](https://github.com/SSDeepthiKatta/Python/blob/master/LAB3/Documentation/Screenshots/in-out/t4_output.PNG)   
+**Explanation:**  
+When the K value increases to higher value, the model is simplest and all test data point will belong to the same class as the majority class. This is under fit with high bias and low variance, so the graph shows lesser accuracy.
+When the K value decreases, say K =1 then the resolution is too fine. This is overfit with low bias and high variance, so the graph shows the higher accuracy of 100%.   
+
+# IMPLEMENTATION & CODE SNIPPET
+Task 1:
+To implement LDA on a dataset, libraries are imported from scikit-learn. Here digits dataset is loaded as the input and where the variable X takes the data and y takes target from dataset. Target names are loaded as well to names. 
+ 
+Now, a prediction model is designed by splitting the dataset with the training data of 70% and testing data of 30%, so test_size given as 0.30.
+K-neighbors classification is used which fits the model according to the training data and predicts the value with the neighbors given as 5 which is stored in y_pred.
+ 
+Now, Linear Discriminant Analysis is performed on X-testing data and y- prediction data by transforming in variation to the data collected from digits dataset.
+A figure is plotted which represents 3 regions in red, blue and green showing the linear grouped data of  0,1,2.
+ 
+Task 2:
+Similar to task, digits dataset is split into 80% training data and 20% testing data by importing the libraries form scikit learn.
+ 
+For applying support vector classification(SVC) on dataset, kernel is specified as the parameter. Different types of kernel are used in classification. This task involves the differences between the ‘Linear Kernel’ and ‘RBF Kernel’.
+ 
+The classification is implemented by considering the model from SVM with the specification being Linear or RBF. 
+Then model is fit into training co-ordinates and the output prediction is calculated. Accuracy method from the metrics library is used in calculating the difference between the test data and the predicted data. 
+Task 3:
+Natural Language Toolkit(nltk) is imported, to get all the functions which helps to perform the functions. Word_tokenize is used in splitting the words either individually or sentence wise. WordNetLemmatizer helps in lemmatizing the words, ngrams is used for getting the bi-grams of the text. ‘lines’ contains all the text present in the text file which is given as the input.
+ 
+To get all the sentences into a single strings which helps in tokenizing the words separately and also divides sentences separately. 
+Lemmatization normally aiming to remove inflectional endings only and to return the base or dictionary form of a word, which is known as lemma.
+ 
+Bi-grams are splitting of words in text file in groups of two, with consecutive words like (one, two), (two, three),(three, four)… Ngrams is considered where ‘n’value can be changes based on type of grams expecting, here n=2 being bi-grams.
+ 
+For each word, pos tag is attached by using .join() method. The whole string is tokenized into words with their pos tags and FreqDist() gives the frequency of the grams containing in the text file.
+Most frequently repeated grams are takes as t_c and top five bi-grams are taken into t_c_f are printed. Bi-grams 
+ 
+
+ 
+
+
+
+
+
+
+
+
+
+
+Task 4:
+
+ 
+
+ 
+ 
+
+
+
+
+
+DEPLOYMENT
+For this assignment, all the code is deployed on PYCHARM software saving all the program files in .py format. The console window is used for giving the inputs and for getting the outputs from the code.
+Task 1 Deployment:
+The input is loading dataset which is given while implementing the code and the output is plot which is shown as a figure.
+ 
+
+Task 2 Deployment:
+The data and target responses are loaded from digits dataset as input. The accuracy values of both the classifications are taken from the console window of pycharm software.
+ 
+Task 3 Deployment:
+Input text file reads all the lines of text and the opeartions performed on the test like lemmatiation, bi-grams on the text, word frequency of the bi-grams and the listing of top five sentences which contains most commonly repeated top five bi-grams are shown in console window.
+ 
+Task 4 Deployment:
+Considered input data is loaded form iris dataset and the figure depicting the accuracy and k value variation is shown as output in the form of a graph.
+ 
+
+LIMITATIONS
+The provided code meets all the requirements of the tasks given. But few limitations of the code are listed below:
+	In Task 1, 
+	
+
+
+REFERENCES
