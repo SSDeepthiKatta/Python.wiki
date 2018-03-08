@@ -1,6 +1,6 @@
-Welcome to Wiki page!
+Welcome to Wiki page of Lab Assignment 3!
 # AUTHOR
-This document is a part of Lab Assignment #2 submitted by SATYA SAI DEEPTHI KATTA (ID: 21), a graduate student majoring in computer science at University of Missouri Kansas City. The lab assignment carried out under Python and Deep Learning course(CS5590) taught by Dr. Yungyug Lee along with Rashmi, Saira and Vijaya Yeruva.    
+This wiki page is a part of Lab Assignment #2 submitted by SATYA SAI DEEPTHI KATTA (ID: 21), a graduate student majoring in computer science at University of Missouri Kansas City. The lab assignment carried out under Python and Deep Learning course(CS5590) taught by Dr. Yungyug Lee along with Rashmi, Saira and Vijaya Yeruva.    
 
 # OBJECTIVE   
 The main aim of the lab work is to create an exposure to some concepts in Python language like:   
