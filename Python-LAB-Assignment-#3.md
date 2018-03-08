@@ -88,30 +88,18 @@ Lemmatization normally aiming to remove inflectional endings only and to return 
 Bi-grams are splitting of words in text file in groups of two, with consecutive words like (one, two), (two, three),(three, four)… Ngrams is considered where ‘n’value can be changes based on type of grams expecting, here n=2 being bi-grams.   
 ![](https://github.com/SSDeepthiKatta/Python/blob/master/LAB3/Documentation/Screenshots/codesnippets/t3_code3.PNG)    
 For each word, pos tag is attached by using .join() method. The whole string is tokenized into words with their pos tags and FreqDist() gives the frequency of the grams containing in the text file.
-Most frequently repeated grams are takes as t_c and top five bi-grams are taken into t_c_f are printed. Bi-grams 
- 
+Most frequently repeated grams are takes as t_c and top five bi-grams are taken into t_c_f are printed.    
+![](https://github.com/SSDeepthiKatta/Python/blob/master/LAB3/Documentation/Screenshots/codesnippets/t3_code4.PNG)    
+To get the top five sentences, text file is tokenized into sentences and then for each sentence bi-grams are generated comparing each with top five commonly repeated bi-grams deduced in the above. If both are a match then they are appended to the final string (f_s).    
+![](https://github.com/SSDeepthiKatta/Python/blob/master/LAB3/Documentation/Screenshots/codesnippets/t3_code5.PNG)    
 
- 
-
-
-
-
-
-
-
-
-
-
-## Task 4:
-
- 
-
- 
- 
-
-
-
-
+## Task 4:   
+To implement KNN algorithm, the data is taken from IRIS dataset by importing suitable libraries from scikit learn.   
+![](https://github.com/SSDeepthiKatta/Python/blob/master/LAB3/Documentation/Screenshots/codesnippets/t4_code1.PNG)    
+A prediction model is designed with 20% testing data and 80% training data and standardized scalers are imported from scikilearn preprocessing library to normalize the training and testing data of X variable.     
+![](https://github.com/SSDeepthiKatta/Python/blob/master/LAB3/Documentation/Screenshots/codesnippets/t4_code2.PNG)    
+A for loop takes the variations of k value by changing the n_neighbors in KNeighborsClassifier. The changing K value gives different accuracy values which are plotted in the graph.   
+![](https://github.com/SSDeepthiKatta/Python/blob/master/LAB3/Documentation/Screenshots/codesnippets/t4_code3.PNG)    
 
 # DEPLOYMENT
 For this assignment, all the code is deployed on PYCHARM software saving all the program files in .py format. The console window is used for giving the inputs and for getting the outputs from the code.   
