@@ -43,7 +43,10 @@ For executing the tasks given in the lab assignment, advanced version of Python 
 The Digits Dataset is taken as input and a prediction model is built with 30%testing data and 70% training data. The output is given as the figure plotting the linear discriminant analysis on the digits dataset.   
  ![](https://github.com/SSDeepthiKatta/Python/blob/master/LAB3/Documentation/Screenshots/in-out/output1.PNG)      
 **Explanation:**  
-LR(Logistic Regression) makes no assumptions on the distribution of the explanatory data, LDA has been developed for normally distributed explanatory variables. It is therefore reasonable to expect LDA to give better results in the case when the normality assumptions are fulfilled, but in all other situations LR should be more appropriate.    
+Logistic Regression(LR) weights are estimated using maximum likelihood, whereas LDA(Linear Discriminant Analysis) parameters are computed using the estimated mean and variance from the normal distribution.    
+•	When the classes are well separated, the parameter estimates for LR model would give unstable results.     
+•	If the number of observations is small ad distribution of feature si normal in each class, then LDA gives stable results.    
+In the task 1, LR makes no assumptions on the distribution of the explanatory data, LDA has been developed for normally distributed explanatory variables. It is therefore reasonable to expect LDA to give better results in the case when the normality assumptions are fulfilled, but in all other situations LR should be more appropriate.    
 ## Task 2:   
 The digits dataset is given as the input for the task. The data and target are loaded form the digits dataset into the variables and the SVC is applied on Linear and RBF Kernel.     
 The accuracy values from the support vector classifications are given as the output.  
