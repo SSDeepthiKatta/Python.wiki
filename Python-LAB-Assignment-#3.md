@@ -18,10 +18,12 @@ The features involved in each task are documented below.
 **Task 1:**  
 **_LDA on Wine Dataset_**   
 The task is to perform the Linear Discriminant analysis on wine dataset by loading the values and give the classification of 3 classes in the dataset. Also to state the convincible differences between logistic regression and linear discrimination analysis.    
+   
 **Task 2:**  
 **_SVM classification on Linear and RBF_**    
 The task mainly features the differences between the SVM classifications on any dataset which is split into 20% testing data and 80% training data.     
 To apply SVC with Linear Kernel and RBF kernel and report which is better for the dataset taken in the program.   
+   
 **Task 3:**  
 **_NPL Features_**   
 This task involves applying NLP features on a input text   
